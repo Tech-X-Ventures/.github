@@ -102,13 +102,15 @@ Try it live: [tech-x-ventures.github.io/PrepPilot](https://tech-x-ventures.githu
 
 ### 2. Pocket
 
-**A digital product initiative by Tech-X-Ventures.**
+**A modern expense tracker — a responsive, browser-based personal finance dashboard with balances, budgets, spending charts and transactions.**
 
 Explore the project repository:
 
 [![Pocket Repository](https://img.shields.io/badge/Explore-Pocket-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/pocket)
 
-<sub>Status: Project repository created. Further product details to be announced.</sub>
+Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.io/pocket/)
+
+<sub>Status: Live — Fintech Dashboard, no backend, data stays in your browser.</sub>
 
 ## 🔬 Innovation & Development
 
