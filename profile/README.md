@@ -88,7 +88,19 @@ Our selected technology ecosystem includes:
 
 ## 🏗️ Our Products & Projects
 
-### 1. Pocket
+### 1. PrepPilot
+
+**A free AI study copilot for BTech students — syllabus and notes in, daily revision plan and exam-style practice questions out.**
+
+Explore the project repository:
+
+[![PrepPilot Repository](https://img.shields.io/badge/Explore-PrepPilot-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/PrepPilot)
+
+Try it live: [tech-x-ventures.github.io/PrepPilot](https://tech-x-ventures.github.io/PrepPilot/)
+
+<sub>Status: Live — v1.3.2, with Learn Hub and Topic Guide.</sub>
+
+### 2. Pocket
 
 **A digital product initiative by Tech-X-Ventures.**
 
