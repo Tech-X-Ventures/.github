@@ -112,6 +112,18 @@ Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.i
 
 <sub>Status: Live — Fintech Dashboard, no backend, data stays in your browser.</sub>
 
+### 3. Family Health Companion
+
+**Medicine proof, vaccines, vitals and emergency care for the whole Indian family.**
+
+Explore the project repository:
+
+[![Family Health Companion Repository](https://img.shields.io/badge/Explore-Family_Health_Companion-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/Family-Health-Companion)
+
+Try it live: [tech-x-ventures.github.io/Family-Health-Companion](https://tech-x-ventures.github.io/Family-Health-Companion/)
+
+<sub>Status: Live — v1.0.0, with medicine proof, refill alerts, Emergency Card, vitals and UIP vaccinations.</sub>
+
 ## 🔬 Innovation & Development
 
 We believe technology should continuously evolve.
