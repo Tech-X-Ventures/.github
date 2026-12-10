@@ -10,7 +10,7 @@
 
 Building intelligent systems, innovative software, and next-generation digital products.
 
-[![Organization](https://img.shields.io/badge/GitHub-Tech--X--Ventures-181717?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures)
+<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-Tech--X--Ventures-181717?style=for-the-badge&logo=github" alt="Organization"></a>
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Technology-126BFF?style=for-the-badge)
 ![Innovation](https://img.shields.io/badge/Mindset-Innovation-00C8FF?style=for-the-badge)
 
@@ -94,9 +94,9 @@ Our selected technology ecosystem includes:
 
 Explore the project repository:
 
-[![PrepPilot Repository](https://img.shields.io/badge/Explore-PrepPilot-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/PrepPilot)
+<a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-PrepPilot-126BFF?style=for-the-badge&logo=github" alt="PrepPilot Repository"></a>
 
-Try it live: [tech-x-ventures.github.io/PrepPilot](https://tech-x-ventures.github.io/PrepPilot/)
+Try it live: <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/PrepPilot</a>
 
 <sub>Status: Live — v1.3.2, with Learn Hub and Topic Guide.</sub>
 
@@ -106,9 +106,9 @@ Try it live: [tech-x-ventures.github.io/PrepPilot](https://tech-x-ventures.githu
 
 Explore the project repository:
 
-[![Pocket Repository](https://img.shields.io/badge/Explore-Pocket-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/pocket)
+<a href="https://github.com/Tech-X-Ventures/pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-126BFF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
 
-Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.io/Pocket/)
+Try it live: <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/pocket</a>
 
 <sub>Status: Live — Fintech Dashboard, no backend, data stays in your browser.</sub>
 
@@ -118,9 +118,9 @@ Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.i
 
 Explore the project repository:
 
-[![Family Health Companion Repository](https://img.shields.io/badge/Explore-Family_Health_Companion-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/Family-Health-Companion)
+<a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Family_Health_Companion-126BFF?style=for-the-badge&logo=github" alt="Family Health Companion Repository"></a>
 
-Try it live: [tech-x-ventures.github.io/Family-Health-Companion](https://tech-x-ventures.github.io/Family-Health-Companion/)
+Try it live: <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/Family-Health-Companion</a>
 
 <sub>Status: Live — v1.0.0, with medicine proof, refill alerts, Emergency Card, vitals and UIP vaccinations.</sub>
 
@@ -163,10 +163,10 @@ Interested in collaborating?
 
 **Tech-X-Ventures**
 
-- GitHub: [github.com/Tech-X-Ventures](https://github.com/Tech-X-Ventures)
-- Website: [Tech-x-Ventures](https://tech-x-ventures.github.io/Tech-X-Ventures/)
+- GitHub: <a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer">github.com/Tech-X-Ventures</a>
+- Website: <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer">Tech-x-Ventures</a>
 - LinkedIn: Coming soon
-- Email: [TechXventures@outlook.com](mailto:TechXventures@outlook.com)
+- Email: <a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">TechXventures@outlook.com</a>
 
 ---
 
