@@ -108,7 +108,7 @@ Explore the project repository:
 
 [![Pocket Repository](https://img.shields.io/badge/Explore-Pocket-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/pocket)
 
-Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.io/pocket/)
+Try it live: [tech-x-ventures.github.io/pocket](https://tech-x-ventures.github.io/Pocket/)
 
 <sub>Status: Live — Fintech Dashboard, no backend, data stays in your browser.</sub>
 
