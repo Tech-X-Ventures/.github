@@ -99,7 +99,14 @@ Interested in collaborating?
 
 **Tech-X-Ventures**
 
-<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/white" width="20" height="20" alt="GitHub" /> GitHub</a> &nbsp;·&nbsp; <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/githubpages/white" width="20" height="20" alt="Website" /> Website</a> &nbsp;·&nbsp; <a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">✉️ Email</a> &nbsp;·&nbsp; <img src="https://skillicons.dev/icons?i=linkedin" width="20" height="20" alt="LinkedIn" /> LinkedIn — Coming soon
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/white" width="20" height="20" alt="GitHub" /> GitHub</a></td>
+    <td align="center"><a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/githubpages/white" width="20" height="20" alt="Website" /> Website</a></td>
+    <td align="center"><a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">✉️ Email</a></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linkedin" width="20" height="20" alt="LinkedIn" /> LinkedIn — Coming soon</td>
+  </tr>
+</table>
 
 ---
 
