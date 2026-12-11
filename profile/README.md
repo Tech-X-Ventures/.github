@@ -41,12 +41,12 @@ To become a globally recognized AI and technology company by developing an ecosy
 ## 🧠 Our Focus Areas
 
 | | |
-|---|---|
-| 🤖 Artificial Intelligence & Machine Learning | 🧩 AI Agents & Multi-Agent Systems |
-| 💻 Software & Web Development | 📱 Mobile Application Development |
-| ⚙️ Automation & Workflow Engineering | 🔬 AI Research & Development |
-| ☁️ Cloud Computing & DevOps | 🔐 Cybersecurity |
-| 🛠️ Developer Tools & Platforms | 🌍 Open-Source Projects |
+|:---:|:---:|
+| 🤖 **Artificial Intelligence & Machine Learning** | 🧩 **AI Agents & Multi-Agent Systems** |
+| 💻 **Software & Web Development** | 📱 **Mobile Application Development** |
+| ⚙️ **Automation & Workflow Engineering** | 🔬 **AI Research & Development** |
+| ☁️ **Cloud Computing & DevOps** | 🔐 **Cybersecurity** |
+| 🛠️ **Developer Tools & Platforms** | 🌍 **Open-Source Projects** |
 
 ## 💻 Technology Stack
 
