@@ -52,34 +52,13 @@ To become a globally recognized AI and technology company by developing an ecosy
 
 Our selected technology ecosystem includes:
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**Frontend & Backend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Artificial Intelligence**
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-
-**Database & Automation**
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+| Category | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
+| **Frontend & Backend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
+| **Artificial Intelligence** | ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge) |
+| **Database & Automation** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) |
+| **Development Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
 
 <sub>These represent our selected technology stack. Technologies are at different stages of adoption and development; not all are currently deployed.</sub>
 
@@ -89,23 +68,23 @@ We believe technology should continuously evolve.
 
 Our development approach emphasizes:
 
-- Research-driven innovation
-- Scalable software architecture
-- Intelligent automation
-- Open-source collaboration
-- Continuous learning and improvement
-- Practical real-world applications
+- 🔬 **Research-driven innovation**
+- 🏗️ **Scalable software architecture**
+- 🤖 **Intelligent automation**
+- 🌍 **Open-source collaboration**
+- 📚 **Continuous learning and improvement**
+- 💡 **Practical real-world applications**
 
 ## 🗺️ Our Roadmap
 
 | Stage | Direction |
-|---|---|
-| 01 | Establish company identity and development infrastructure |
-| 02 | Develop core software products |
-| 03 | Build AI-powered systems and intelligent agents |
-| 04 | Expand automation and developer platforms |
-| 05 | Research advanced AI technologies |
-| 06 | Build a larger ecosystem of digital products |
+|:---:|---|
+| **01** | 🚀 Establish company identity and development infrastructure |
+| **02** | 💻 Develop core software products |
+| **03** | 🤖 Build AI-powered systems and intelligent agents |
+| **04** | ⚙️ Expand automation and developer platforms |
+| **05** | 🔬 Research advanced AI technologies |
+| **06** | 🌐 Build a larger ecosystem of digital products |
 
 ## 🤝 Collaboration
 
@@ -113,19 +92,19 @@ We welcome developers, researchers, designers, and technology enthusiasts intere
 
 Interested in collaborating?
 
-- Explore our repositories.
-- Follow our development journey.
-- Contribute to open-source projects.
-- Share ideas and technical improvements.
+- 🔍 **Explore our repositories.**
+- 👀 **Follow our development journey.**
+- 💡 **Contribute to open-source projects.**
+- ✨ **Share ideas and technical improvements.**
 
 ## 📬 Connect With Us
 
 **Tech-X-Ventures**
 
-- GitHub: <a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer">github.com/Tech-X-Ventures</a>
-- Website: <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer">Tech-x-Ventures</a>
-- LinkedIn: Coming soon
-- Email: <a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">TechXventures@outlook.com</a>
+<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-030611?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
+<a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/LinkedIn-Coming_soon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Coming soon"/>
 
 ---
 
