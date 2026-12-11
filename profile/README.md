@@ -54,11 +54,11 @@ Our selected technology ecosystem includes:
 
 | Category | Technologies |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| **Frontend & Backend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
-| **Artificial Intelligence** | ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge) |
-| **Database & Automation** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) |
-| **Development Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py" width="32" height="32" alt="Python" /> Python &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=js" width="32" height="32" alt="JavaScript" /> JavaScript &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=ts" width="32" height="32" alt="TypeScript" /> TypeScript |
+| **Frontend & Backend** | <img src="https://skillicons.dev/icons?i=react" width="32" height="32" alt="React" /> React &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=html" width="32" height="32" alt="HTML5" /> HTML5 &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=css" width="32" height="32" alt="CSS3" /> CSS3 &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=fastapi" width="32" height="32" alt="FastAPI" /> FastAPI |
+| **Artificial Intelligence** | <img src="https://cdn.simpleicons.org/ollama/white" width="32" height="32" alt="Ollama" /> Ollama &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/langgraph" width="32" height="32" alt="LangGraph" /> LangGraph |
+| **Database & Automation** | <img src="https://skillicons.dev/icons?i=sqlite" width="32" height="32" alt="SQLite" /> SQLite &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/n8n" width="32" height="32" alt="n8n" /> n8n |
+| **Development Tools** | <img src="https://skillicons.dev/icons?i=git" width="32" height="32" alt="Git" /> Git &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub" /> GitHub &nbsp;&nbsp; <img src="https://skillicons.dev/icons?i=vscode" width="32" height="32" alt="VS Code" /> VS Code |
 
 <sub>These represent our selected technology stack. Technologies are at different stages of adoption and development; not all are currently deployed.</sub>
 
@@ -101,10 +101,7 @@ Interested in collaborating?
 
 **Tech-X-Ventures**
 
-<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-030611?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
-<a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/LinkedIn-Coming_soon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Coming soon"/>
+<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/white" width="20" height="20" alt="GitHub" /> GitHub</a> &nbsp;·&nbsp; <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/githubpages/white" width="20" height="20" alt="Website" /> Website</a> &nbsp;·&nbsp; <a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">✉️ Email</a> &nbsp;·&nbsp; <img src="https://skillicons.dev/icons?i=linkedin" width="20" height="20" alt="LinkedIn" /> LinkedIn — Coming soon
 
 ---
 
