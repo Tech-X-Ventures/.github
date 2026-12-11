@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.jpg" alt="Tech-X-Ventures Logo" width="120" style="border-radius: 12px;"/>
+<img src="https://raw.githubusercontent.com/Tech-X-Ventures/Tech-X-Ventures/main/og-image.png" alt="Tech-X-Ventures — Innovate Beyond Limits" width="100%"/>
 
 # TECH-X-VENTURES
 
@@ -38,18 +38,23 @@ To innovate, research, and develop next-generation software and intelligent syst
 
 To become a globally recognized AI and technology company by developing an ecosystem of intelligent products, autonomous AI agents, innovative software platforms, and advanced research-driven technologies that transform industries and redefine the possibilities of technology.
 
+## 🏗️ Our Products & Projects
+
+| # | Product | What it does | Status | Links |
+|---|---|---|---|---|
+| 1 | **PrepPilot** | A free AI study copilot for BTech students — syllabus and notes in, daily revision plan and exam-style practice questions out. | 🟢 Live — v1.3.3, with Learn Hub and Topic Guide | <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">Try Live ↗</a> · <a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer">Repository</a> |
+| 2 | **Pocket** | A modern expense tracker — a responsive, browser-based personal finance dashboard with balances, budgets, spending charts and transactions. | 🟢 Live — Fintech Dashboard, no backend, data stays in your browser | <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">Try Live ↗</a> · <a href="https://github.com/Tech-X-Ventures/pocket" target="_blank" rel="noopener noreferrer">Repository</a> |
+| 3 | **Family Health Companion** | Medicine proof, vaccines, vitals and emergency care for the whole Indian family. | 🟢 Live — v1.0.0, with medicine proof, refill alerts, Emergency Card, vitals and UIP vaccinations | <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">Try Live ↗</a> · <a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer">Repository</a> |
+
 ## 🧠 Our Focus Areas
 
-- Artificial Intelligence & Machine Learning
-- AI Agents & Multi-Agent Systems
-- Software & Web Development
-- Mobile Application Development
-- Automation & Workflow Engineering
-- AI Research & Development
-- Cloud Computing & DevOps
-- Cybersecurity
-- Developer Tools & Platforms
-- Open-Source Projects
+| | |
+|---|---|
+| 🤖 Artificial Intelligence & Machine Learning | 🧩 AI Agents & Multi-Agent Systems |
+| 💻 Software & Web Development | 📱 Mobile Application Development |
+| ⚙️ Automation & Workflow Engineering | 🔬 AI Research & Development |
+| ☁️ Cloud Computing & DevOps | 🔐 Cybersecurity |
+| 🛠️ Developer Tools & Platforms | 🌍 Open-Source Projects |
 
 ## 💻 Technology Stack
 
@@ -85,44 +90,6 @@ Our selected technology ecosystem includes:
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 <sub>These represent our selected technology stack. Technologies are at different stages of adoption and development; not all are currently deployed.</sub>
-
-## 🏗️ Our Products & Projects
-
-### 1. PrepPilot
-
-**A free AI study copilot for BTech students — syllabus and notes in, daily revision plan and exam-style practice questions out.**
-
-Explore the project repository:
-
-<a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-PrepPilot-126BFF?style=for-the-badge&logo=github" alt="PrepPilot Repository"></a>
-
-Try it live: <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/PrepPilot</a>
-
-<sub>Status: Live — v1.3.2, with Learn Hub and Topic Guide.</sub>
-
-### 2. Pocket
-
-**A modern expense tracker — a responsive, browser-based personal finance dashboard with balances, budgets, spending charts and transactions.**
-
-Explore the project repository:
-
-<a href="https://github.com/Tech-X-Ventures/pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-126BFF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
-
-Try it live: <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/pocket</a>
-
-<sub>Status: Live — Fintech Dashboard, no backend, data stays in your browser.</sub>
-
-### 3. Family Health Companion
-
-**Medicine proof, vaccines, vitals and emergency care for the whole Indian family.**
-
-Explore the project repository:
-
-<a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Family_Health_Companion-126BFF?style=for-the-badge&logo=github" alt="Family Health Companion Repository"></a>
-
-Try it live: <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">tech-x-ventures.github.io/Family-Health-Companion</a>
-
-<sub>Status: Live — v1.0.0, with medicine proof, refill alerts, Emergency Card, vitals and UIP vaccinations.</sub>
 
 ## 🔬 Innovation & Development
 
