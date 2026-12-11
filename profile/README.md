@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Tech-X-Ventures/.github/main/profile/hero-banner.png" alt="Tech-X-Ventures — Engineering Beyond of the Clouds. Innovate Beyond Limits." width="100%"/>
 
-<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/github/white" width="20" height="20" alt="GitHub" /> Tech-X-Ventures</a> &nbsp;·&nbsp; 🎯 Focus: AI &amp; Technology &nbsp;·&nbsp; 💡 Mindset: Innovation
+🎯 Focus: AI &amp; Technology &nbsp;·&nbsp; 💡 Mindset: Innovation
 
 </div>
 
